@@ -1,4 +1,5 @@
 http://m.zhwnl.cn/
+http://www.ooopic.com/
 https://1px.run/
 https://adsense.google.com/
 https://analytics.google.com/
@@ -16,8 +17,10 @@ https://copilot.microsoft.com/
 https://diffsuite.com/
 https://ditu.amap.com/
 https://docs.cloudbase.net/
+https://dribbble.com
 https://duckduckgo.com/
 https://erya.mooc.chaoxing.com/
+https://facebook.com
 https://fanqienovel.com/
 https://fanyi.baidu.com
 https://fanyi.sogou.com
@@ -31,6 +34,7 @@ https://grok.com/
 https://guanjia.qq.com/
 https://hao.360.com/
 https://html5.moji.com/
+https://huaban.com
 https://ima.qq.com/
 https://jp.tao.co/
 https://js.design/
@@ -56,12 +60,14 @@ https://search.google.com/
 https://search.yahoo.com/
 https://shimo.im/
 https://tcb.cloud.tencent.com/
+https://telegram.org
 https://tianqi.qq.com/
 https://tieba.baidu.com/
 https://to-do.live.com/
 https://translate.google.com
 https://tv.cctv.com/
 https://tv.sohu.com/
+https://usepanda.com/
 https://v.163.com/
 https://v.qq.com/
 https://video.sina.com.cn/
@@ -69,6 +75,7 @@ https://wannianli.xuenb.com/
 https://weather.cctv.com/
 https://weather.com/
 https://web.shanbay.com/
+https://weibo.com
 https://weibo.com/
 https://weread.qq.com/
 https://www.12306.cn/
@@ -119,6 +126,7 @@ https://www.huanqiu.com/
 https://www.huya.com/
 https://www.ifeng.com/
 https://www.imooc.com/
+https://www.instagram.com/
 https://www.iqiyi.com/
 https://www.iwencai.com/
 https://www.ixigua.com/
@@ -137,6 +145,7 @@ https://www.nlc.cn/
 https://www.nmc.cn/
 https://www.notion.so/
 https://www.nowcoder.com/
+https://www.pinterest.com/
 https://www.qcc.com/
 https://www.qianwen.com/
 https://www.qidian.com/
@@ -168,6 +177,7 @@ https://www.youku.com/
 https://www.zhihu.com/
 https://www.zongheng.com/
 https://www.zxxk.com/
+https://x.com
 https://xueqiu.com/
 https://xueshu.baidu.com/
 https://y.qq.com/
